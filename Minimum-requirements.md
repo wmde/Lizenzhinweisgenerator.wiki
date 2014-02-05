@@ -1,8 +1,8 @@
 * Information on Website  
-  ** Information about project
-  ** Link to source code
-  ** Credits (incl. Contact/Imprint)
-  ** Report bugs/issues/feedback
+  * Information about project
+  * Link to source code
+  * Credits (incl. Contact/Imprint)
+  * Report bugs/issues/feedback
 
 * Standalone application/website (desktop - no mobile support required yet)
 
@@ -12,6 +12,6 @@
 * The illustration depends on how the user wants to reuse the image (e.g. print medium, website, internal, etc..)
 
 * How to choose an image:
-  ** drag and drop
-  ** URL to image or thumbnail
-  ** name of wikipedia article (could be more than one image, tool needs to be able to rotate through images)
+  * drag and drop
+  * URL to image or thumbnail
+  * name of wikipedia article (could be more than one image, tool needs to be able to rotate through images)
