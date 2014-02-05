@@ -7,7 +7,7 @@
 * Standalone application/website (desktop - no mobile support required yet)
 
 * Implementation of the questionnaire
-* Show a valid licence already from the beginning after an image was chosen and also show a valid licence throughout all steps 
+* Show a valid licence already from the beginning after an image was chosen and also show a valid licence throughout all steps
 * Show image and attribution within an "illustration" and make it clear to the user what parts are important
 * The illustration depends on how the user wants to reuse the image (e.g. print medium, website, internal, etc..)
 
