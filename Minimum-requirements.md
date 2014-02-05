@@ -15,3 +15,6 @@
   * drag and drop
   * URL to image or thumbnail
   * name of wikipedia article (could be more than one image, tool needs to be able to rotate through images)
+
+2014-02-05 KickOff Meeting Minutes:
+https://docs.google.com/a/wikimedia.de/document/d/1hO6cxQad5q3g3nB7FVP41kpptN2ZEqeYqnwLDJlU45s/edit
