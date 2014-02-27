@@ -39,7 +39,7 @@ email: politik@wikimedia.de
 Oh, das freut uns! Das heißt, wir freuen uns noch mehr, sobald dieser
 Fehler behoben wurde und nicht mehr vorkommt. Bitte sage uns dazu
 Bescheid, was nicht so funktioniert hat wie gedacht, entweder per
-email (Abraham.Taherivand@wikimedia.de) oder auf der
+email development@wikimedia.de oder auf der
 Entwicklerplattform
 https://github.com/wmde/file-reuse/issues?state=open
 
