@@ -29,7 +29,7 @@ Wir freuen uns über jede Art von Rückmeldung an:
 
 Wikimedia Deutschland
 - Politik und Gesellschaft -
-Obentrautstrasse 23-24
+Tempelhofer Ufer 23-24
 10963 Berlin
 email: politik@wikimedia.de
 
