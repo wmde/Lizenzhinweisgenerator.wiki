@@ -16,3 +16,6 @@ As a WP reader I want to be able to generate a customized licence credit for my 
 
 
 
+# Done:
+
+
