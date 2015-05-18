@@ -1,4 +1,7 @@
-# Story-Time #1
+# Backlog:
+
+
+# Ready for Sprint: Story-Time #1
 
 Low-key investigation of the technical feasibility of a new idea via prototype (MVP):
 
